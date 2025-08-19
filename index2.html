@@ -1,0 +1,115 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mainGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#764ba2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f093fb;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cardGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.95" />
+      <stop offset="100%" style="stop-color:#f8fafc;stop-opacity:0.95" />
+    </linearGradient>
+    <linearGradient id="buttonGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#dc2626;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#b91c1c;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e0e7ff;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="10" stdDeviation="15" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="1000" fill="url(#mainGradient)" rx="24"/>
+  
+  <!-- Decorative circles -->
+  <circle cx="150" cy="100" r="60" fill="rgba(255,255,255,0.1)"/>
+  <circle cx="650" cy="200" r="40" fill="rgba(255,255,255,0.08)"/>
+  <circle cx="100" cy="800" r="50" fill="rgba(255,255,255,0.06)"/>
+  <circle cx="700" cy="850" r="35" fill="rgba(255,255,255,0.1)"/>
+  
+  <!-- Dotted pattern -->
+  <pattern id="dots" patternUnits="userSpaceOnUse" width="40" height="40">
+    <circle cx="20" cy="20" r="2" fill="rgba(255,255,255,0.15)"/>
+  </pattern>
+  <rect width="800" height="300" fill="url(#dots)" y="0"/>
+  
+  <!-- Logo -->
+  <circle cx="400" cy="120" r="45" fill="#dc2626" filter="url(#shadow)"/>
+  <text x="400" y="135" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="48" font-weight="bold">O</text>
+  
+  <!-- Main Title -->
+  <text x="400" y="220" text-anchor="middle" fill="url(#textGradient)" font-family="Arial, sans-serif" font-size="64" font-weight="bold">LEVEL UP YOUR</text>
+  <text x="400" y="280" text-anchor="middle" fill="url(#textGradient)" font-family="Arial, sans-serif" font-size="64" font-weight="bold">TECH CAREER</text>
+  
+  <!-- Subtitle -->
+  <text x="400" y="340" text-anchor="middle" fill="#fbbf24" font-family="Arial, sans-serif" font-size="44" font-weight="bold" filter="url(#glow)">2-MONTH FRONT-END</text>
+  <text x="400" y="390" text-anchor="middle" fill="#fbbf24" font-family="Arial, sans-serif" font-size="44" font-weight="bold" filter="url(#glow)">DEVELOPMENT TRAINING</text>
+  
+  <!-- Main content card -->
+  <rect x="60" y="450" width="680" height="480" fill="url(#cardGradient)" rx="24" filter="url(#shadow)"/>
+  
+  <!-- Highlight section -->
+  <rect x="90" y="480" width="620" height="120" fill="#1e293b" rx="16"/>
+  <text x="400" y="520" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="28" font-weight="bold">LEARN TO BUILD MODERN WEBSITES</text>
+  <text x="400" y="550" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-family="Arial, sans-serif" font-size="18">NO EXPERIENCE NEEDED!</text>
+  
+  <!-- Tech stack icons -->
+  <rect x="250" y="565" width="60" height="25" fill="#3b82f6" rx="12"/>
+  <text x="280" y="581" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="bold">HTML</text>
+  
+  <rect x="320" y="565" width="60" height="25" fill="#8b5cf6" rx="12"/>
+  <text x="350" y="581" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="bold">CSS</text>
+  
+  <rect x="390" y="565" width="60" height="25" fill="#06b6d4" rx="12"/>
+  <text x="420" y="581" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="bold">JS</text>
+  
+  <rect x="460" y="565" width="60" height="25" fill="#10b981" rx="12"/>
+  <text x="490" y="581" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="bold">React</text>
+  
+  <!-- Details grid -->
+  <!-- Start Date -->
+  <rect x="120" y="630" width="280" height="80" fill="#f8fafc" rx="12" stroke="#3b82f6" stroke-width="3"/>
+  <text x="130" y="650" fill="#64748b" font-family="Arial, sans-serif" font-size="12" font-weight="bold">START DATE</text>
+  <text x="130" y="675" fill="#1e293b" font-family="Arial, sans-serif" font-size="20" font-weight="bold">September 1, 2025</text>
+  
+  <!-- Duration -->
+  <rect x="420" y="630" width="280" height="80" fill="#f8fafc" rx="12" stroke="#3b82f6" stroke-width="3"/>
+  <text x="430" y="650" fill="#64748b" font-family="Arial, sans-serif" font-size="12" font-weight="bold">DURATION</text>
+  <text x="430" y="675" fill="#1e293b" font-family="Arial, sans-serif" font-size="20" font-weight="bold">2 Months Intensive</text>
+  
+  <!-- Schedule -->
+  <rect x="120" y="730" width="280" height="80" fill="#f8fafc" rx="12" stroke="#3b82f6" stroke-width="3"/>
+  <text x="130" y="750" fill="#64748b" font-family="Arial, sans-serif" font-size="12" font-weight="bold">SCHEDULE</text>
+  <text x="130" y="775" fill="#1e293b" font-family="Arial, sans-serif" font-size="18" font-weight="bold">3 Days/Week</text>
+  <text x="130" y="795" fill="#1e293b" font-family="Arial, sans-serif" font-size="18" font-weight="bold">10:00 AM - 2:00 PM</text>
+  
+  <!-- Mode -->
+  <rect x="420" y="730" width="280" height="80" fill="#f8fafc" rx="12" stroke="#3b82f6" stroke-width="3"/>
+  <text x="430" y="750" fill="#64748b" font-family="Arial, sans-serif" font-size="12" font-weight="bold">LEARNING MODE</text>
+  <text x="430" y="775" fill="#1e293b" font-family="Arial, sans-serif" font-size="18" font-weight="bold">Hybrid Training</text>
+  <text x="430" y="795" fill="#1e293b" font-family="Arial, sans-serif" font-size="18" font-weight="bold">(Onsite + Online)</text>
+  
+  <!-- Price highlight -->
+  <rect x="250" y="840" width="300" height="50" fill="url(#buttonGradient)" rx="25" filter="url(#shadow)"/>
+  <text x="400" y="870" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="22" font-weight="bold">₦200,000 per participant</text>
+  
+  <!-- CTA Button -->
+  <rect x="200" y="950" width="400" height="70" fill="url(#buttonGradient)" rx="35" filter="url(#shadow)"/>
+  <text x="400" y="995" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="32" font-weight="bold">ENROLL TODAY!</text>
+  
+  <!-- Decorative coding symbols -->
+  <text x="750" y="180" fill="rgba(255,255,255,0.2)" font-family="monospace" font-size="48" font-weight="bold">&lt;/&gt;</text>
+  <text x="50" y="400" fill="rgba(255,255,255,0.2)" font-family="monospace" font-size="36" font-weight="bold">{ }</text>
+  <text x="720" y="750" fill="rgba(255,255,255,0.2)" font-family="monospace" font-size="40" font-weight="bold">&lt;div&gt;</text>
+</svg>
